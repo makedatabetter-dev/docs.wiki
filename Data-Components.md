@@ -1,4 +1,3 @@
-# Data Components
 
 | Data Components  | Specifications | Source | Demo & Docs |
 | ------------- | ------------- | -------- | ------- |
