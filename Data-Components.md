@@ -2,6 +2,8 @@
 | Data Components  | Specifications | Source | Demo & Docs |
 | ------------- | ------------- | -------- | ------- |
 | gid-create-concept | [View Specs](https://github.com/makedatabetter-dev/gid-create-concept#gid-create-concept) | [View Source](https://github.com/makedatabetter-dev/gid-create-concept)|  | 
+| gid-remove-concept | [View Specs](https://github.com/makedatabetter-dev/gid-remove-concept#gid-remove-concept) | [View Source](https://github.com/makedatabetter-dev/gid-remove-concept)|  | 
+| gid-edit-concept | [View Specs](https://github.com/makedatabetter-dev/gid-edit-concept#gid-create-concept) | [View Source](https://github.com/makedatabetter-dev/gid-edit-concept)|  | 
 | gid-list-concepts| [View Specs](https://github.com/makedatabetter-dev/gid-list-concepts#gid-list-concepts) | [View Source](https://github.com/makedatabetter-dev/gid-list-concepts)| [View Demo](https://makedatabetter-dev.github.io/gid-list-concepts/) | 
 | gid-concept-details| [View Specs](https://github.com/makedatabetter-dev/gid-concept-details#gid-concept-details) | [View Source](https://github.com/makedatabetter-dev/gid-concept-details)| [View Demo](https://makedatabetter-dev.github.io/gid-concept-details/) | 
 | gid-curate-concept| [View Specs](https://github.com/makedatabetter-dev/gid-curate-concept#gid-curate-concept)  | [View Source](https://github.com/makedatabetter-dev/gid-curate-concept)|
