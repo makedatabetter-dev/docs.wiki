@@ -6,7 +6,7 @@
 | gid-edit-concept        | [View Source](https://github.com/makedatabetter-dev/gid-edit-concept) | [View Demo](https://makedatabetter-dev.github.io/gid-edit-concept) |
 | gid-list-concepts       | [View Source](https://github.com/makedatabetter-dev/gid-list-concepts) | [View Demo](https://makedatabetter-dev.github.io/gid-list-concepts) |
 | gid-concept-details     | [View Source](https://github.com/makedatabetter-dev/gid-concept-details) | [View Demo](https://makedatabetter-dev.github.io/gid-concept-details) |
-| gid-curate-concept      | [View Source](https://github.com/makedatabetter-dev/gid-curate-concept) | [View Demo](https://github.com/makedatabetter-dev/gid-curate-concept) |
+| gid-curate-concept      | [View Source](https://github.com/makedatabetter-dev/gid-curate-concept) | [View Demo](https://makedatabetter-dev.github.io/gid-curate-concept)  |
 | gid-concept-health      | ON HOLD                                  |                                          |
 | ~~gid-columns~~         | [~~View Source~~](https://github.com/makedatabetter-dev/gid-columns) |                                          |
 | ~~gid-concept-service~~ | [~~View Source~~](https://github.com/makedatabetter-dev/gid-concept-service) |                                          |
