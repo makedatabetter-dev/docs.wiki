@@ -13,3 +13,4 @@
 | gid-get-samples         | [View Source](https://github.com/makedatabetter-dev/gid-get-samples) | [View Demo](https://makedatabetter-dev.github.io/gid-get-samples) |
 | gid-list-entities       | [View Source](https://github.com/makedatabetter-dev/gid-list-entities) | [View Demo](https://makedatabetter-dev.github.io/gid-list-entities) |
 | gid-recommend-concepts  | [View Source](https://github.com/makedatabetter-dev/gid-recommend-concepts) | [View Demo](https://makedatabetter-dev.github.io/gid-recommend-concepts) |
+| gid-auth  | [View Source](https://github.com/makedatabetter-dev/gid-auth) | [View Demo](https://makedatabetter-dev.github.io/gid-auth) |
