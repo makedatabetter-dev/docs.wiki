@@ -17,3 +17,7 @@
 | gid-faceted-search  | [View Source](https://github.com/makedatabetter-dev/gid-faceted-search) | [View Demo](https://makedatabetter-dev.github.io/gid-faceted-search) |
 | gid-list-connections  | [View Source](https://github.com/makedatabetter-dev/gid-list-connections) | |
 | gid-add-connection  | [View Source](https://github.com/makedatabetter-dev/gid-add-connection) | |
+| gid-add-connection  | [View Source](https://github.com/makedatabetter-dev/gid-add-connection) | |
+| gid-flag-concept  | [View Source](https://github.com/makedatabetter-dev/gid-flag-concept) | |
+| gid-list-requests | [View Source](https://github.com/makedatabetter-dev/gid-list-requests ) | |
+| gid-review-concept | [View Source](https://github.com/makedatabetter-dev/gid-review-concept) | |
