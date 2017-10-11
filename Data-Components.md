@@ -7,14 +7,13 @@
 | gid-list-concepts       | [View Source](https://github.com/makedatabetter-dev/gid-list-concepts) | [View Demo](https://makedatabetter-dev.github.io/gid-list-concepts) |
 | gid-concept-details     | [View Source](https://github.com/makedatabetter-dev/gid-concept-details) | [View Demo](https://makedatabetter-dev.github.io/gid-concept-details) |
 | gid-curate-concept      | [View Source](https://github.com/makedatabetter-dev/gid-curate-concept) | [View Demo](https://makedatabetter-dev.github.io/gid-curate-concept)  |
-| gid-concept-health      | ON HOLD                                  |                                          |
+| gid-concept-health      | ON HOLD   |       |
 | gid-get-samples         | [View Source](https://github.com/makedatabetter-dev/gid-get-samples) | [View Demo](https://makedatabetter-dev.github.io/gid-get-samples) |
 | gid-list-entities       | [View Source](https://github.com/makedatabetter-dev/gid-list-entities) | [View Demo](https://makedatabetter-dev.github.io/gid-list-entities) |
 | gid-recommend-concepts  | [View Source](https://github.com/makedatabetter-dev/gid-recommend-concepts) | [View Demo](https://makedatabetter-dev.github.io/gid-recommend-concepts) |
-| gid-auth  | [View Source](https://github.com/makedatabetter-dev/gid-auth) | [View Demo](https://makedatabetter-dev.github.io/gid-auth) |
+| gid-auth | [View Source](https://github.com/makedatabetter-dev/gid-auth) | [View Demo](https://makedatabetter-dev.github.io/gid-auth) |
 | gid-faceted-search  | [View Source](https://github.com/makedatabetter-dev/gid-faceted-search) | [View Demo](https://makedatabetter-dev.github.io/gid-faceted-search) |
 | gid-list-connections  | [View Source](https://github.com/makedatabetter-dev/gid-list-connections) | |
-| gid-add-connection  | [View Source](https://github.com/makedatabetter-dev/gid-add-connection) | |
 | gid-add-connection  | [View Source](https://github.com/makedatabetter-dev/gid-add-connection) | |
 | gid-flag-concept  | [View Source](https://github.com/makedatabetter-dev/gid-flag-concept) | |
 | gid-list-requests | [View Source](https://github.com/makedatabetter-dev/gid-list-requests ) | |
