@@ -19,4 +19,4 @@
 | ~~gid-list-requests~~ | [View Source](https://github.com/makedatabetter-dev/gid-list-requests ) | [See gid-concept-referrals](https://makedatabetter-dev.github.io/gid-concept-referrals)|
 | ~~gid-review-concept~~ | [View Source](https://github.com/makedatabetter-dev/gid-review-concept) | [See gid-concept-referrals](https://makedatabetter-dev.github.io/gid-concept-referrals) |
 | gid-concept-referrals | [View Source](https://github.com/makedatabetter-dev/gid-concept-referrals) |  [View Demo](https://makedatabetter-dev.github.io/gid-concept-referrals) |
-| gid-connections | [View Source](https://github.com/makedatabetter-dev/gid-connections) | work in progress |
+| gid-connections | [View Source](https://github.com/makedatabetter-dev/gid-connections) | [View Demo](https://makedatabetter-dev.github.io/gid-connections/)  |
