@@ -13,10 +13,5 @@
 | gid-recommend-concepts  | [View Source](https://github.com/makedatabetter-dev/gid-recommend-concepts) | [View Demo](https://makedatabetter-dev.github.io/gid-recommend-concepts) |
 | gid-auth | [View Source](https://github.com/makedatabetter-dev/gid-auth) | [View Demo](https://makedatabetter-dev.github.io/gid-auth) |
 | gid-faceted-search  | [View Source](https://github.com/makedatabetter-dev/gid-faceted-search) | [View Demo](https://makedatabetter-dev.github.io/gid-faceted-search) |
-| ~~gid-list-connections~~  | [View Source](https://github.com/makedatabetter-dev/gid-list-connections) | [see gid-connections](https://makedatabetter-dev.github.io/gid-connections/) |
-| ~~gid-add-connection~~  | [View Source](https://github.com/makedatabetter-dev/gid-add-connection) | [see gid-connections](https://makedatabetter-dev.github.io/gid-connections/) |
-| ~~gid-flag-concept~~  | [View Source](https://github.com/makedatabetter-dev/gid-flag-concept) |[See gid-concept-referrals](https://makedatabetter-dev.github.io/gid-concept-referrals) |
-| ~~gid-list-requests~~ | [View Source](https://github.com/makedatabetter-dev/gid-list-requests ) | [See gid-concept-referrals](https://makedatabetter-dev.github.io/gid-concept-referrals)|
-| ~~gid-review-concept~~ | [View Source](https://github.com/makedatabetter-dev/gid-review-concept) | [See gid-concept-referrals](https://makedatabetter-dev.github.io/gid-concept-referrals) |
 | gid-concept-referrals | [View Source](https://github.com/makedatabetter-dev/gid-concept-referrals) |  [View Demo](https://makedatabetter-dev.github.io/gid-concept-referrals) |
 | gid-connections | [View Source](https://github.com/makedatabetter-dev/gid-connections) | [View Demo](https://makedatabetter-dev.github.io/gid-connections/)  |
